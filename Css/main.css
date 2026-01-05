@@ -1,0 +1,44 @@
+h1{color: darkred; 
+    font-size: 50px;
+    text-shadow: 8px 8px 8px pink;
+
+}
+
+button{
+    background-color: darkred;
+    color: aliceblue;
+    width: 180px;
+    padding: 20px;
+    margin-left: 500px;
+    border-radius: 20px;
+   
+}
+
+h2{
+    color: darkred;
+    font-size: 50px;
+    text-shadow: 6px 6px 6px pink;
+}
+
+img{
+    width: 400px;
+    height: 400px;
+}
+
+button:hover{
+    background-color: blue;
+    color: black;
+}
+
+
+.response
+{
+    margin-left: 20px;
+    background-color: black;
+    color: white;
+}
+
+.response:hover{
+    background-color: gray;
+    color: black;
+}
